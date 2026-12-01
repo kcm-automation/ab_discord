@@ -2,6 +2,8 @@ name: Update member list DB
 
 on:
   workflow_dispatch:
+  repository_dispatch:
+    types: [member-list-db]
   schedule:
     - cron: "2,17,32,47 * * * *"  # every 15mins but uncommon
 
