@@ -1,4 +1,5 @@
-name: Update member list DB
+name: Update member list DBa
+run-name: Update member list DBb
 
 on:
   workflow_dispatch:
